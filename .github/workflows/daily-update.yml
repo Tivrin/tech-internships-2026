@@ -1,0 +1,44 @@
+name: Daily Live Jobs Update
+
+on:
+  schedule:
+    # Runs daily at 05:30 UTC
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tech-internships-2026-update
+  cancel-in-progress: false
+
+jobs:
+  update-jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch live verified openings from Tivrin and regenerate board
+        run: node scripts/update_jobs.mjs
+
+      - name: Commit and push updated listings
+        run: |
+          git config user.name "tivrin-bot"
+          git config user.email "team@tivrin.com"
+          if git diff --quiet README.md data/jobs.json data/jobs.csv; then
+            echo "No listing changes detected."
+            exit 0
+          fi
+          COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/jobs.json","utf8")).total_jobs)')
+          DATE_UTC=$(date -u +"%Y-%m-%d")
+          git add README.md data/jobs.json data/jobs.csv
+          git commit -m "chore: refresh ${COUNT} verified global tech & finance internships (${DATE_UTC})"
+          git push
