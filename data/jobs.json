@@ -1,13 +1,58 @@
 {
-  "updated_at": "2026-12-05T14:40:24.315Z",
+  "updated_at": "2026-12-06T14:39:49.684Z",
   "source": "https://tivrin.com/mcp/public",
-  "total_jobs": 235,
+  "total_jobs": 232,
   "categories": [
     {
       "id": "international-remote-internships",
       "title": "International & Remote Internships (US, UK, Europe, UAE & Global)",
-      "count": 47,
+      "count": 42,
       "jobs": [
+        {
+          "job_id": 774290,
+          "employer": "bp",
+          "title": "Intern - Upstream - Wells - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-wells-oman-bp-muscat-774290"
+        },
+        {
+          "job_id": 774289,
+          "employer": "bp",
+          "title": "Intern - Upstream - Quality Engineer - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-quality-engineer-oman-bp-muscat-774289"
+        },
+        {
+          "job_id": 774288,
+          "employer": "bp",
+          "title": "Intern - Upstream - Procurement - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-procurement-oman-bp-muscat-774288"
+        },
         {
           "job_id": 735452,
           "employer": "Airbnb",
@@ -429,21 +474,6 @@
           "url": "https://tivrin.com/jobs/internship-associate-quality-engineer-hitachi-dammam-760316"
         },
         {
-          "job_id": 732517,
-          "employer": "Schaeffler",
-          "title": "Co-Op - Humanoid Robotics (Electrical Engineering) - 2027",
-          "country": "AE",
-          "location": "Troy, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-24",
-          "posted_short": "Nov 24",
-          "url": "https://tivrin.com/jobs/co-op-humanoid-robotics-electrical-engineering-2027-schaeffler-united-arab-emirates-732517"
-        },
-        {
           "job_id": 718684,
           "employer": "Tamara",
           "title": "Instore Operations Intern",
@@ -502,111 +532,6 @@
           "posted_on": "2026-11-24",
           "posted_short": "Nov 24",
           "url": "https://tivrin.com/jobs/people-and-culture-intern-accorhotel-manama-713336"
-        },
-        {
-          "job_id": 717841,
-          "employer": "Umdasch Group",
-          "title": "Accountant Intern",
-          "country": "AE",
-          "location": "Jebel Ali, Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-22",
-          "posted_short": "Nov 22",
-          "url": "https://tivrin.com/jobs/accountant-intern-umdasch-group-dubai-717841"
-        },
-        {
-          "job_id": 717393,
-          "employer": "Qatar Airways",
-          "title": "Summer Internship Programme (Qatari National)",
-          "country": "QA",
-          "location": "Qatar, Qatar",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-22",
-          "posted_short": "Nov 22",
-          "url": "https://tivrin.com/jobs/summer-internship-programme-qatari-national-qatar-airways-qatar-717393"
-        },
-        {
-          "job_id": 714797,
-          "employer": "Axios International",
-          "title": "Intern-Patient Care (Abu Dhabi)",
-          "country": "AE",
-          "location": "Abu Dhabi, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-21",
-          "posted_short": "Nov 21",
-          "url": "https://tivrin.com/jobs/intern-patient-care-abu-dhabi-axios-international-abu-dhabi-714797"
-        },
-        {
-          "job_id": 714791,
-          "employer": "Axios International",
-          "title": "Intern-Patient Care (Dubai)",
-          "country": "AE",
-          "location": "Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-21",
-          "posted_short": "Nov 21",
-          "url": "https://tivrin.com/jobs/intern-patient-care-dubai-axios-international-dubai-714791"
-        },
-        {
-          "job_id": 714785,
-          "employer": "Axios International",
-          "title": "Intern -Patient Care (KSA)",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-21",
-          "posted_short": "Nov 21",
-          "url": "https://tivrin.com/jobs/intern-patient-care-ksa-axios-international-riyadh-714785"
-        },
-        {
-          "job_id": 710803,
-          "employer": "Schaeffler",
-          "title": "Co-Op Student - Fort Mill Plant - Fall 2027",
-          "country": "AE",
-          "location": "United Arab Emirates, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-21",
-          "posted_short": "Nov 21",
-          "url": "https://tivrin.com/jobs/co-op-student-fort-mill-plant-fall-2027-schaeffler-united-arab-emirates-710803"
-        },
-        {
-          "job_id": 710802,
-          "employer": "Schaeffler",
-          "title": "Co-Op Student - Fort Mill Plant - Spring 2027",
-          "country": "AE",
-          "location": "United Arab Emirates, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-21",
-          "posted_short": "Nov 21",
-          "url": "https://tivrin.com/jobs/co-op-student-fort-mill-plant-spring-2027-schaeffler-united-arab-emirates-710802"
         },
         {
           "job_id": 717878,
@@ -751,36 +676,6 @@
           "url": "https://tivrin.com/jobs/software-engineer-intern-velocix-solutions-india-bengaluru-734578"
         },
         {
-          "job_id": 771374,
-          "employer": "TraceLink",
-          "title": "Sofware Engineer Intern",
-          "country": null,
-          "location": "Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-05",
-          "posted_short": "Dec 5",
-          "url": "https://tivrin.com/jobs/sofware-engineer-intern-tracelink-pune-771374"
-        },
-        {
-          "job_id": 771372,
-          "employer": "TraceLink",
-          "title": "Software Engineer Intern",
-          "country": null,
-          "location": "Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-05",
-          "posted_short": "Dec 5",
-          "url": "https://tivrin.com/jobs/software-engineer-intern-tracelink-pune-771372"
-        },
-        {
           "job_id": 770674,
           "employer": "Labcorp",
           "title": "Intern - Software Development Associate",
@@ -824,6 +719,21 @@
           "posted_on": "2026-12-05",
           "posted_short": "Dec 5",
           "url": "https://tivrin.com/jobs/intern-data-programming-labcorp-bengaluru-770668"
+        },
+        {
+          "job_id": 770419,
+          "employer": "RE1055 GE Renewable Energy Technologies",
+          "title": "Intern",
+          "country": null,
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-04",
+          "posted_short": "Dec 4",
+          "url": "https://tivrin.com/jobs/intern-re1055-ge-renewable-energy-technologies-hyderabad-770419"
         },
         {
           "job_id": 770108,
@@ -871,21 +781,6 @@
           "url": "https://tivrin.com/jobs/qa-intern-blue-machines-ai-bengaluru-769945"
         },
         {
-          "job_id": 756902,
-          "employer": "JIN Johnson Controls",
-          "title": "IT Intern",
-          "country": null,
-          "location": "Pune",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/it-intern-jin-johnson-controls-pune-756902"
-        },
-        {
           "job_id": 755736,
           "employer": "Wonder Global (India) Technology Centre",
           "title": "Technology-Intern",
@@ -899,21 +794,6 @@
           "posted_on": "2026-12-04",
           "posted_short": "Dec 4",
           "url": "https://tivrin.com/jobs/technology-intern-wonder-global-india-technology-centre-hyderabad-755736"
-        },
-        {
-          "job_id": 749222,
-          "employer": "Symbol Technologies",
-          "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/2027-6-month-internship-bengaluru-software-engineering-symbol-technologies-bengaluru-749222"
         },
         {
           "job_id": 768271,
@@ -974,21 +854,6 @@
           "posted_on": "2026-11-24",
           "posted_short": "Nov 24",
           "url": "https://tivrin.com/jobs/sdet1-ss-supply-chain-solution-gurugram-678037"
-        },
-        {
-          "job_id": 759820,
-          "employer": "Boeing",
-          "title": "Structural Analysis Engineer Intern",
-          "country": null,
-          "location": "Chennai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-02",
-          "posted_short": "Dec 2",
-          "url": "https://tivrin.com/jobs/structural-analysis-engineer-intern-boeing-chennai-759820"
         },
         {
           "job_id": 734470,
@@ -1381,21 +1246,6 @@
           "url": "https://tivrin.com/jobs/software-engineer-intern-coy-app-gurugram-630152"
         },
         {
-          "job_id": 412726,
-          "employer": "HB+",
-          "title": "IT Intern",
-          "country": null,
-          "location": "Bhubaneswar",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": "₹5k–₹15k a month",
-          "details": "₹5k–₹15k a month",
-          "posted_on": "2026-11-04",
-          "posted_short": "Nov 4",
-          "url": "https://tivrin.com/jobs/it-intern-hb-bhubaneswar-412726"
-        },
-        {
           "job_id": 616347,
           "employer": "Enveu",
           "title": "Full-Stack Developer Intern",
@@ -1409,21 +1259,6 @@
           "posted_on": "2026-11-12",
           "posted_short": "Nov 12",
           "url": "https://tivrin.com/jobs/full-stack-software-engineering-intern-enveu-noida-616347"
-        },
-        {
-          "job_id": 608142,
-          "employer": "Boeing",
-          "title": "Software Engineer Intern",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-11-11",
-          "posted_short": "Nov 11",
-          "url": "https://tivrin.com/jobs/software-engineer-intern-boeing-bengaluru-608142"
         },
         {
           "job_id": 604055,
@@ -1469,21 +1304,6 @@
           "posted_on": "2026-11-10",
           "posted_short": "Nov 10",
           "url": "https://tivrin.com/jobs/hardware-intern-thales-bengaluru-603148"
-        },
-        {
-          "job_id": 538871,
-          "employer": "HPE",
-          "title": "External Intern",
-          "country": null,
-          "location": "Remote",
-          "work_mode": "Remote",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-11-05",
-          "posted_short": "Nov 5",
-          "url": "https://tivrin.com/jobs/external-intern-hpe-bengaluru-538871"
         },
         {
           "job_id": 622898,
@@ -1619,14 +1439,134 @@
           "posted_on": "2026-10-29",
           "posted_short": "Oct 29",
           "url": "https://tivrin.com/jobs/node-js-intern-cloud-counselage-mumbai-575060"
+        },
+        {
+          "job_id": 574921,
+          "employer": "Cloud Counselage",
+          "title": "Android Intern",
+          "country": null,
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-29",
+          "posted_short": "Oct 29",
+          "url": "https://tivrin.com/jobs/android-intern-cloud-counselage-mumbai-574921"
+        },
+        {
+          "job_id": 558046,
+          "employer": "Power Recruitment",
+          "title": "Web Development Intern/Co-op",
+          "country": null,
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-29",
+          "posted_short": "Oct 29",
+          "url": "https://tivrin.com/jobs/web-development-intern-co-op-power-recruitment-faridabad-558046"
+        },
+        {
+          "job_id": 451841,
+          "employer": "Stirring Minds",
+          "title": "WordPress Developer-Intern",
+          "country": null,
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-29",
+          "posted_short": "Oct 29",
+          "url": "https://tivrin.com/jobs/wordpress-developer-intern-stirring-minds-delhi-451841"
+        },
+        {
+          "job_id": 434692,
+          "employer": "Network of Creative Thinkers",
+          "title": "Design Quality Assurance Intern",
+          "country": null,
+          "location": "Remote",
+          "work_mode": "Remote",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-29",
+          "posted_short": "Oct 29",
+          "url": "https://tivrin.com/jobs/design-quality-assurance-intern-network-of-creative-thinkers-panchgani-434692"
+        },
+        {
+          "job_id": 549052,
+          "employer": "#1 Vinayak InfoSoft - SEO Company Ahmedabad",
+          "title": "Live Project Training in Ahmedabad",
+          "country": null,
+          "location": "Ahmedabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-10-31",
+          "posted_short": "Oct 31",
+          "url": "https://tivrin.com/jobs/live-project-training-in-ahmedabad-1-vinayak-infosoft-seo-company-ahmedabad-ahmedabad-549052"
+        },
+        {
+          "job_id": 550250,
+          "employer": "#1 Vinayak InfoSoft - SEO Company Ahmedabad",
+          "title": "Job Vacancy in Vinayak Infosoft",
+          "country": null,
+          "location": "Ahmedabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-10-31",
+          "posted_short": "Oct 31",
+          "url": "https://tivrin.com/jobs/job-vacancy-in-vinayak-infosoft-1-vinayak-infosoft-seo-company-ahmedabad-ahmedabad-550250"
+        },
+        {
+          "job_id": 398471,
+          "employer": "Futriqai Technologies",
+          "title": "Software Developer Intern",
+          "country": null,
+          "location": "Puducherry",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-10-31",
+          "posted_short": "Oct 31",
+          "url": "https://tivrin.com/jobs/software-developer-intern-futriqai-technologies-puducherry-398471"
         }
       ]
     },
     {
       "id": "ai-ml-data-internships",
       "title": "AI, Machine Learning & Data Internships",
-      "count": 45,
+      "count": 50,
       "jobs": [
+        {
+          "job_id": 773687,
+          "employer": "BestEx Research",
+          "title": "Intern - FIX Onboarding Electronic Trading Engineer",
+          "country": null,
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": "₹40k a month",
+          "details": "₹40k a month",
+          "posted_on": "2026-12-05",
+          "posted_short": "Dec 5",
+          "url": "https://tivrin.com/jobs/intern-fix-onboarding-electronic-trading-engineer-bestex-research-bengaluru-773687"
+        },
         {
           "job_id": 716745,
           "employer": "Alphawizz Technologies",
@@ -1688,6 +1628,21 @@
           "url": "https://tivrin.com/jobs/operations-intern-weekday-ai-bengaluru-768208"
         },
         {
+          "job_id": 768655,
+          "employer": "USR0 Revvity Health Sciences",
+          "title": "Procurement & Supply Planning - Intern",
+          "country": null,
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-04",
+          "posted_short": "Dec 4",
+          "url": "https://tivrin.com/jobs/procurement-and-supply-planning-intern-usr0-revvity-health-sciences-mumbai-768655"
+        },
+        {
           "job_id": 768309,
           "employer": "Proofpoint Cloud Security Services",
           "title": "AI Research Intern",
@@ -1716,6 +1671,21 @@
           "posted_on": "2026-12-02",
           "posted_short": "Dec 2",
           "url": "https://tivrin.com/jobs/product-management-intern-zycus-mumbai-748212"
+        },
+        {
+          "job_id": 750394,
+          "employer": "USR0 Revvity Health Sciences",
+          "title": "Intern-Procurement",
+          "country": null,
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-02",
+          "posted_short": "Dec 2",
+          "url": "https://tivrin.com/jobs/intern-procurement-usr0-revvity-health-sciences-mumbai-750394"
         },
         {
           "job_id": 735972,
@@ -1793,6 +1763,36 @@
           "url": "https://tivrin.com/jobs/ai-video-creator-intern-generative-media-and-brand-storytelling-qube-cinema-chennai-747863"
         },
         {
+          "job_id": 746443,
+          "employer": "MaximusLabs AI",
+          "title": "Search Engine Optimization Analyst",
+          "country": null,
+          "location": "Coimbatore",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-11-26",
+          "posted_short": "Nov 26",
+          "url": "https://tivrin.com/jobs/search-engine-optimization-analyst-maximuslabs-ai-coimbatore-746443"
+        },
+        {
+          "job_id": 741239,
+          "employer": "NPS Prism",
+          "title": "Intern, NPS Prism",
+          "country": null,
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-11-25",
+          "posted_short": "Nov 25",
+          "url": "https://tivrin.com/jobs/intern-nps-prism-nps-prism-gurugram-741239"
+        },
+        {
           "job_id": 746449,
           "employer": "MaximusLabs AI",
           "title": "SEO Analyst",
@@ -1806,6 +1806,21 @@
           "posted_on": "2026-11-26",
           "posted_short": "Nov 26",
           "url": "https://tivrin.com/jobs/seo-analyst-maximuslabs-ai-coimbatore-746449"
+        },
+        {
+          "job_id": 746446,
+          "employer": "MaximusLabs AI",
+          "title": "Junior SEO Analyst",
+          "country": null,
+          "location": "Coimbatore",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-11-26",
+          "posted_short": "Nov 26",
+          "url": "https://tivrin.com/jobs/junior-seo-analyst-maximuslabs-ai-coimbatore-746446"
         },
         {
           "job_id": 738896,
@@ -2168,36 +2183,6 @@
           "url": "https://tivrin.com/jobs/gen-ai-developer-intern-abex-excellence-chennai-550009"
         },
         {
-          "job_id": 550008,
-          "employer": "ABEX Excellence",
-          "title": "Machine Learning Intern",
-          "country": null,
-          "location": "Chennai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-10-29",
-          "posted_short": "Oct 29",
-          "url": "https://tivrin.com/jobs/machine-learning-intern-abex-excellence-chennai-550008"
-        },
-        {
-          "job_id": 550004,
-          "employer": "ABEX Excellence",
-          "title": "AI Research Intern",
-          "country": null,
-          "location": "Chennai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-10-29",
-          "posted_short": "Oct 29",
-          "url": "https://tivrin.com/jobs/ai-research-intern-abex-excellence-chennai-550004"
-        },
-        {
           "job_id": 61533,
           "employer": "K-T India",
           "title": "Intern / Co-Op Technical",
@@ -2301,6 +2286,21 @@
           "posted_on": "2026-10-26",
           "posted_short": "Oct 26",
           "url": "https://tivrin.com/jobs/artificial-intelligence-internship-bringle-excellence-mumbai-119058"
+        },
+        {
+          "job_id": 119057,
+          "employer": "Bringle Excellence",
+          "title": "Machine Learning Internship",
+          "country": null,
+          "location": "Thane",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-10-26",
+          "posted_short": "Oct 26",
+          "url": "https://tivrin.com/jobs/machine-learning-internship-bringle-excellence-mumbai-119057"
         }
       ]
     },
@@ -2309,6 +2309,36 @@
       "title": "Finance, Quant, Consulting & Product Internships",
       "count": 55,
       "jobs": [
+        {
+          "job_id": 774721,
+          "employer": "Bajaj Capital",
+          "title": "Client Engagement Intern",
+          "country": null,
+          "location": "Indore",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/client-engagement-intern-bajaj-capital-indore-774721"
+        },
+        {
+          "job_id": 774720,
+          "employer": "Bajaj Capital",
+          "title": "Client Engajement Intern - Dhanbad 2 Dec 26",
+          "country": null,
+          "location": "Dhanbad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/client-engajement-intern-dhanbad-2-dec-26-bajaj-capital-dhanbad-774720"
+        },
         {
           "job_id": 772875,
           "employer": "Bajaj Capital",
@@ -2340,21 +2370,6 @@
           "url": "https://tivrin.com/jobs/intern-state-street-bengaluru-769761"
         },
         {
-          "job_id": 769029,
-          "employer": "Bajaj Capital",
-          "title": "Tele intern",
-          "country": null,
-          "location": "Kharagpur",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/tele-intern-bajaj-capital-kharagpur-769029"
-        },
-        {
           "job_id": 769608,
           "employer": "Fitsol",
           "title": "ESG Intern",
@@ -2370,36 +2385,6 @@
           "url": "https://tivrin.com/jobs/esg-intern-fitsol-gurugram-769608"
         },
         {
-          "job_id": 769041,
-          "employer": "EisnerAmper",
-          "title": "Intern - Management Trainee",
-          "country": null,
-          "location": "Mumbai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/intern-management-trainee-eisneramper-mumbai-769041"
-        },
-        {
-          "job_id": 751692,
-          "employer": "Bajaj Capital",
-          "title": "Client Engagement Intern",
-          "country": null,
-          "location": "Malda +3 more",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/client-engagement-intern-bajaj-capital-malda-751692"
-        },
-        {
           "job_id": 749069,
           "employer": "Whatfix",
           "title": "Finance Intern (6 months Internship)",
@@ -2413,6 +2398,21 @@
           "posted_on": "2026-12-03",
           "posted_short": "Dec 3",
           "url": "https://tivrin.com/jobs/finance-intern-6-months-internship-whatfix-bengaluru-749069"
+        },
+        {
+          "job_id": 758341,
+          "employer": "Cushman & Wakefield Property Management Services",
+          "title": "EIC Intern",
+          "country": null,
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-12-04",
+          "posted_short": "Dec 4",
+          "url": "https://tivrin.com/jobs/eic-intern-cushman-and-wakefield-property-management-services-gurugram-758341"
         },
         {
           "job_id": 768815,
@@ -2503,21 +2503,6 @@
           "posted_on": "2026-12-03",
           "posted_short": "Dec 3",
           "url": "https://tivrin.com/jobs/chartered-accountant-ca-articleship-techdome-hyderabad-753879"
-        },
-        {
-          "job_id": 754988,
-          "employer": "Buro Happold",
-          "title": "Intern - Sustainability Consultant",
-          "country": null,
-          "location": "Hyderabad",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-03",
-          "posted_short": "Dec 3",
-          "url": "https://tivrin.com/jobs/intern-sustainability-consultant-buro-happold-hyderabad-754988"
         },
         {
           "job_id": 754458,
@@ -2760,21 +2745,6 @@
           "url": "https://tivrin.com/jobs/intern-product-designer-i-cvent-gurugram-731083"
         },
         {
-          "job_id": 726067,
-          "employer": "Honeywell",
-          "title": "Intern Bachelors User Exp Dsgn",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-11-30",
-          "posted_short": "Nov 30",
-          "url": "https://tivrin.com/jobs/intern-bachelors-user-exp-dsgn-honeywell-bengaluru-726067"
-        },
-        {
           "job_id": 662391,
           "employer": "Gaura Nitai Technologies",
           "title": "Project Management Intern",
@@ -2833,21 +2803,6 @@
           "posted_on": "2026-11-25",
           "posted_short": "Nov 25",
           "url": "https://tivrin.com/jobs/oliver-wyman-core-consulting-group-associate-consultant-iit-delhi-marsh-mclennan-gurugram-685394"
-        },
-        {
-          "job_id": 764073,
-          "employer": "HSBC",
-          "title": "CA Intern",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-11-24",
-          "posted_short": "Nov 24",
-          "url": "https://tivrin.com/jobs/ca-intern-hsbc-bengaluru-764073"
         },
         {
           "job_id": 617736,
@@ -2959,7 +2914,7 @@
           "employer": "ICF Consulting India Pvt",
           "title": "Energy Market Intern",
           "country": null,
-          "location": "Delhi",
+          "location": "Delhi, Bengaluru",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
@@ -3090,6 +3045,36 @@
           "url": "https://tivrin.com/jobs/ca-internship-pandg-home-products-mumbai-607921"
         },
         {
+          "job_id": 769116,
+          "employer": "Mars Int'l",
+          "title": "CA Industrial Internship",
+          "country": null,
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-11-10",
+          "posted_short": "Nov 10",
+          "url": "https://tivrin.com/jobs/ca-industrial-internship-mars-int-l-hyderabad-769116"
+        },
+        {
+          "job_id": 603171,
+          "employer": "Mars",
+          "title": "CA Industrial Internship",
+          "country": null,
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Direct portal",
+          "posted_on": "2026-11-10",
+          "posted_short": "Nov 10",
+          "url": "https://tivrin.com/jobs/ca-industrial-internship-mars-hyderabad-603171"
+        },
+        {
           "job_id": 452031,
           "employer": "SarvM.AI",
           "title": "Product Manager Intern Full Time (Remote)",
@@ -3133,13 +3118,28 @@
           "posted_on": "2026-10-29",
           "posted_short": "Oct 29",
           "url": "https://tivrin.com/jobs/design-intern-truww-pune-550421"
+        },
+        {
+          "job_id": 255919,
+          "employer": "Viga Entertainment Technology",
+          "title": "Internship - UI/UX Designer",
+          "country": null,
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": "₹10k a month",
+          "details": "₹10k a month",
+          "posted_on": "2026-10-26",
+          "posted_short": "Oct 26",
+          "url": "https://tivrin.com/jobs/internship-ui-ux-designer-viga-entertainment-technology-bengaluru-255919"
         }
       ]
     },
     {
       "id": "core-hardware-ops-internships",
       "title": "Hardware, Core Engineering & Operations Internships",
-      "count": 28,
+      "count": 25,
       "jobs": [
         {
           "job_id": 740221,
@@ -3217,19 +3217,19 @@
           "url": "https://tivrin.com/jobs/growth-intern-atlys-india-748296"
         },
         {
-          "job_id": 770419,
-          "employer": "RE1055 GE Renewable Energy Technologies",
-          "title": "Intern",
+          "job_id": 773090,
+          "employer": "Marriott International",
+          "title": "Courtyard By Marriott Agra - University Intern - AP - Operations",
           "country": null,
-          "location": "Hyderabad",
+          "location": "Agra",
           "work_mode": "On-site",
           "remote_scope": null,
           "visa_sponsored": false,
           "pay": null,
           "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/intern-re1055-ge-renewable-energy-technologies-hyderabad-770419"
+          "posted_on": "2026-12-05",
+          "posted_short": "Dec 5",
+          "url": "https://tivrin.com/jobs/courtyard-by-marriott-agra-university-intern-ap-operations-marriott-international-agra-773090"
         },
         {
           "job_id": 769807,
@@ -3262,21 +3262,6 @@
           "url": "https://tivrin.com/jobs/internship-iideo-airbus-bengaluru-769662"
         },
         {
-          "job_id": 768655,
-          "employer": "USR0 Revvity Health Sciences",
-          "title": "Procurement & Supply Planning - Intern",
-          "country": null,
-          "location": "Mumbai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/procurement-and-supply-planning-intern-usr0-revvity-health-sciences-mumbai-768655"
-        },
-        {
           "job_id": 768963,
           "employer": "Paytm Payments Services",
           "title": "Growth Intern - Noida/Gurgaon",
@@ -3307,21 +3292,6 @@
           "url": "https://tivrin.com/jobs/marketing-intern-bajaj-capital-kolkata-751695"
         },
         {
-          "job_id": 759819,
-          "employer": "Boeing",
-          "title": "Electrical Wire Design & Install Engineering Intern",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-02",
-          "posted_short": "Dec 2",
-          "url": "https://tivrin.com/jobs/electrical-wire-design-and-install-engineering-intern-boeing-bengaluru-759819"
-        },
-        {
           "job_id": 736144,
           "employer": "ImagineArt",
           "title": "Product Intern",
@@ -3335,21 +3305,6 @@
           "posted_on": "2026-12-02",
           "posted_short": "Dec 2",
           "url": "https://tivrin.com/jobs/product-intern-imagineart-anantnag-736144"
-        },
-        {
-          "job_id": 750394,
-          "employer": "USR0 Revvity Health Sciences",
-          "title": "Intern-Procurement",
-          "country": null,
-          "location": "Mumbai",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-12-02",
-          "posted_short": "Dec 2",
-          "url": "https://tivrin.com/jobs/intern-procurement-usr0-revvity-health-sciences-mumbai-750394"
         },
         {
           "job_id": 721940,
@@ -3457,6 +3412,21 @@
           "url": "https://tivrin.com/jobs/intern-operations-and-logistics-goodera-bengaluru-613237"
         },
         {
+          "job_id": 567302,
+          "employer": "Liquid Trees",
+          "title": "Lake Monitoring Intern (Part-time)",
+          "country": null,
+          "location": "Karnataka",
+          "work_mode": "On-site",
+          "remote_scope": null,
+          "visa_sponsored": false,
+          "pay": "₹5k a month",
+          "details": "₹5k a month",
+          "posted_on": "2026-10-29",
+          "posted_short": "Oct 29",
+          "url": "https://tivrin.com/jobs/lake-monitoring-intern-part-time-liquid-trees-karnataka-567302"
+        },
+        {
           "job_id": 401365,
           "employer": "WeWork India",
           "title": "Intern, Learning",
@@ -3545,21 +3515,6 @@
           "posted_on": "2026-10-22",
           "posted_short": "Oct 22",
           "url": "https://tivrin.com/jobs/logistics-coordinator-joberie-chandigarh-545604"
-        },
-        {
-          "job_id": 517718,
-          "employer": "Quess Career site",
-          "title": "Intern - Procurement",
-          "country": null,
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "remote_scope": null,
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Direct portal",
-          "posted_on": "2026-10-06",
-          "posted_short": "Oct 6",
-          "url": "https://tivrin.com/jobs/intern-procurement-quess-career-site-bengaluru-517718"
         }
       ]
     }
