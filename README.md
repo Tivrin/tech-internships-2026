@@ -42,7 +42,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Tue, 08 Dec 2026 14:44:06 UTC`
+- **Last synced:** `Tue, 08 Dec 2026 17:04:50 UTC`
 - **Live verified roles in this board:** **237** across **171** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [AI, ML & Data Engineering Jobs 2026](https://github.com/tivrin/ai-ml-engineering-jobs-2026) · [India Fresher & Off-Campus Jobs 2026](https://github.com/tivrin/india-fresher-off-campus-jobs-2026) · [Global Remote & UAE/GCC Jobs 2026](https://github.com/tivrin/global-remote-jobs-2026) · [Tivrin MCP Server](https://github.com/tivrin/tivrin-mcp-server)
@@ -93,9 +93,9 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **MUFG Global Service** | Summer Analyst: Global Corporate and Investment Banking | Dubai, UAE | Visa | Dec 1 | [Apply →](https://tivrin.com/jobs/summer-analyst-global-corporate-and-investment-banking-mufg-global-service-dubai-755651) |
 | **Egis Group** | Mechanical Engineer Intern - Saudi National | Riyadh, KSA | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/mechanical-engineer-intern-saudi-national-egis-group-riyadh-734216) |
 | **Halliburton** | Intern | Al Khobar, KSA | Visa | Nov 29 | [Apply →](https://tivrin.com/jobs/intern-halliburton-al-khobar-722974) |
-| **Citi** | Technology - Application Development, Summer Analyst, Bahrain 2027 | Bahrain | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/technology-application-development-summer-analyst-bahrain-2027-citi-bahrain-761409) |
 | **AccorHotel** | Rooms Intern | Dubai, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/rooms-intern-accorhotel-dubai-712892) |
 | **Roblox** | [Summer 2027 Canada] Software Engineer Intern, Engine | Vancouver, Canada | Visa · C$52/hr | Nov 19 | [Apply →](https://tivrin.com/jobs/summer-2027-canada-software-engineer-intern-engine-roblox-vancouver-718059) |
+| **Citi** | Technology - Application Development, Summer Analyst, Bahrain 2027 | Bahrain | Visa | Nov 30 | [Apply →](https://tivrin.com/jobs/technology-application-development-summer-analyst-bahrain-2027-citi-bahrain-761409) |
 | **Zurich Insurance** | Internship Program - Retail / Operation (Jan 2027) | Remote, UAE | Remote · Visa | Nov 22 | [Apply →](https://tivrin.com/jobs/internship-program-retail-operation-jan-2027-zurich-insurance-dubai-714290) |
 | **Egis Group** | Marketing and Communications Intern | Dubai, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/marketing-and-communications-intern-egis-group-dubai-713386) |
 | **Umdasch Group** | Growth Ventures Internship - Growth & Ecosystem | Jebel Ali, Dubai, UAE | Visa | Nov 24 | [Apply →](https://tivrin.com/jobs/growth-ventures-internship-growth-and-ecosystem-umdasch-group-dubai-735733) |
@@ -128,12 +128,15 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Mnrtechnologies** | Fullstack + AI Intern | Remote | Remote | Dec 4 | [Apply →](https://tivrin.com/jobs/fullstack-ai-intern-mnrtechnologies-india-769585) |
+| **Defence Research and Development Organisation (DRDO)** | SAG, Delhi invites UG & PG Engineering/Science Students for 6 Month Paid… | Delhi | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/sag-delhi-invites-ug-and-pg-engineering-science-students-for-6-month-paid-internship-defence-research-and-development-organisation-drdo-delhi-792268) |
+| **Symbol Technologies** | Intern II-1 | Pune | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/intern-ii-1-symbol-technologies-pune-791838) |
+| **Symbol Technologies** | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Bengaluru | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/2027-6-month-internship-bengaluru-software-engineering-symbol-technologies-bengaluru-791836) |
 | **Sabre Travel Technologies** | Intern | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-sabre-travel-technologies-bengaluru-782214) |
 | **Scopely** | Intern - QA Engineer - Royal Lounge Casino | Bengaluru | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/intern-qa-engineer-royal-lounge-casino-scopely-bengaluru-783817) |
-| **Airbus** | Retrofit Solutions Associate Engineer - Intern | Bengaluru | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/retrofit-solutions-associate-engineer-intern-airbus-bengaluru-774839) |
 | **Lakshmi Global IT Solutions** | HTML Developers | Kakinada | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/html-developers-lakshmi-global-it-solutions-kakinada-778570) |
 | **Coditude** | Intern- DevOps Developer | Pune | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-devops-developer-coditude-pune-777834) |
 | **Impact Analytics** | QA Intern | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/qa-intern-impact-analytics-bengaluru-778736) |
+| **Airbus** | Retrofit Solutions Associate Engineer - Intern | Bengaluru | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/retrofit-solutions-associate-engineer-intern-airbus-bengaluru-774839) |
 | **Velocix Solutions India** | Software Engineer Intern | Remote | Remote | Dec 1 | [Apply →](https://tivrin.com/jobs/software-engineer-intern-velocix-solutions-india-bengaluru-734578) |
 | **TraceLink** | Software Engineer Intern | Pune | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/software-engineer-intern-tracelink-pune-771371) |
 | **Labcorp** | Intern - Software Development Associate | Mumbai | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/intern-software-development-associate-labcorp-mumbai-770674) |
@@ -184,9 +187,6 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Infra360 Solutions** | DevOps Intern | Gurugram | ₹2.4 L–₹3 L a year | Oct 26 | [Apply →](https://tivrin.com/jobs/devops-intern-infra360-solutions-gurugram-81404) |
 | **Mihup** | Tech Intern | Kolkata, Bengaluru | Direct portal | Nov 3 | [Apply →](https://tivrin.com/jobs/tech-intern-mihup-kolkata-399397) |
 | **Cloud Counselage** | Fullstack Developer Intern | Remote | Remote | Oct 29 | [Apply →](https://tivrin.com/jobs/fullstack-developer-intern-cloud-counselage-jaipur-575121) |
-| **Cloud Counselage** | Node.js Intern | Remote | Remote | Oct 29 | [Apply →](https://tivrin.com/jobs/node-js-intern-cloud-counselage-mumbai-575060) |
-| **Cloud Counselage** | Android Intern | Remote | Remote | Oct 29 | [Apply →](https://tivrin.com/jobs/android-intern-cloud-counselage-mumbai-574921) |
-| **Power Recruitment** | Web Development Intern/Co-op | Remote | Remote | Oct 29 | [Apply →](https://tivrin.com/jobs/web-development-intern-co-op-power-recruitment-faridabad-558046) |
 
 <p align="right"><a href="#global-tech-ai--finance-internships-2026">↑ Back to top</a></p>
 
@@ -201,7 +201,6 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **BestEx Research** | Intern - FIX Onboarding Electronic Trading Engineer | Bengaluru | ₹40k a month | Dec 5 | [Apply →](https://tivrin.com/jobs/intern-fix-onboarding-electronic-trading-engineer-bestex-research-bengaluru-773687) |
 | **National Institute of Technology Jamshedpur** | Advertisement for Project Intern in Dept. of ECE funded by JCSTI | Jamshedpur | ₹12k a month | Nov 30 | [Apply →](https://tivrin.com/jobs/advertisement-for-project-intern-in-dept-of-ece-funded-by-jcsti-national-institute-of-technology-jamshedpur-jamshedpur-782032) |
 | **Uniphore Software Systems** | Full Stack AI Engineer (Internship) | Bengaluru | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/full-stack-ai-engineer-internship-uniphore-software-systems-bengaluru-786184) |
-| **Trimble** | AI Automation Intern | Chennai | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/ai-automation-intern-trimble-chennai-781115) |
 | **Harman** | Intern | Gurugram | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-harman-gurugram-781304) |
 | **Carousell Group** | Data Scientist Intern | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/data-scientist-intern-carousell-group-bengaluru-779786) |
 | **Rolls-Royce** | Intern- Data Analytics | Pune | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-data-analytics-rolls-royce-pune-778679) |
@@ -218,9 +217,9 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Zycus** | Intern - Content Marketing | Mumbai | Direct portal | Nov 30 | [Apply →](https://tivrin.com/jobs/intern-content-marketing-zycus-mumbai-735972) |
 | **Blitz** | Business Analyst Intern | Bengaluru | Direct portal | Nov 28 | [Apply →](https://tivrin.com/jobs/business-analyst-intern-blitz-bengaluru-700124) |
 | **JAR** | AI Video Editor Intern | Bengaluru | Direct portal | Nov 27 | [Apply →](https://tivrin.com/jobs/ai-video-editor-intern-jar-bengaluru-769899) |
-| **Qube Cinema** | AI Video Creator Intern (Generative Media & Brand Storytelling) | Chennai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/ai-video-creator-intern-generative-media-and-brand-storytelling-qube-cinema-chennai-747863) |
 | **MaximusLabs AI** | Search Engine Optimization Analyst | Coimbatore | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/search-engine-optimization-analyst-maximuslabs-ai-coimbatore-746443) |
 | **NPS Prism** | Intern, NPS Prism | Gurugram | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/intern-nps-prism-nps-prism-gurugram-741239) |
+| **Qube Cinema** | AI Video Creator Intern (Generative Media & Brand Storytelling) | Chennai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/ai-video-creator-intern-generative-media-and-brand-storytelling-qube-cinema-chennai-747863) |
 | **MaximusLabs AI** | SEO Analyst | Coimbatore | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/seo-analyst-maximuslabs-ai-coimbatore-746449) |
 | **MaximusLabs AI** | Marketing Analyst | Coimbatore | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/marketing-analyst-maximuslabs-ai-coimbatore-746448) |
 | **Revvity** | Procurement & Supply Planning Intern | Thane | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/procurement-and-supply-planning-intern-revvity-thane-782089) |
@@ -244,6 +243,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **HackerRank Careers** | AI Researcher Intern | Bengaluru | Hybrid | Oct 28 | [Apply →](https://tivrin.com/jobs/ai-researcher-intern-hackerrank-careers-bengaluru-59649) |
 | **Raaz** | AI Engineering Intern | Bengaluru | Direct portal | Oct 26 | [Apply →](https://tivrin.com/jobs/ai-engineering-intern-raaz-bengaluru-255694) |
 | **RippleHire** | AI intern | Bengaluru | Direct portal | Oct 26 | [Apply →](https://tivrin.com/jobs/ai-intern-ripplehire-bengaluru-253349) |
+| **Bahwan CyberTek** | Data Engineer - Intern | Chennai | Direct portal | Oct 26 | [Apply →](https://tivrin.com/jobs/data-engineer-intern-bahwan-cybertek-chennai-175072) |
 
 <p align="right"><a href="#global-tech-ai--finance-internships-2026">↑ Back to top</a></p>
 
@@ -256,19 +256,20 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **SPAN** | Intern - Finance | Bengaluru | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/intern-finance-span-bengaluru-784606) |
-| **State Street** | Intern | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-state-street-bengaluru-779882) |
 | **Genpact** | Interns | Jaipur | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/interns-genpact-jaipur-781568) |
 | **PricewaterhouseCoopers Services** | IN_Intern/Trainee | Mumbai | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/in-intern-trainee-pricewaterhousecoopers-services-mumbai-781347) |
 | **Lemon Yellow** | Intern - Business Research Analyst | Thane | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-business-research-analyst-lemon-yellow-thane-781111) |
+| **CommerceIQ** | Product Operations Analyst - Intern | Bengaluru | Direct portal | Dec 8 | [Apply →](https://tivrin.com/jobs/product-operations-analyst-intern-commerceiq-bengaluru-792473) |
+| **State Street** | Intern | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-state-street-bengaluru-779882) |
+| **Marsh McLennan** | Intern - Insurance Operations | Noida | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-insurance-operations-marsh-mclennan-noida-779721) |
+| **Bajaj Capital** | Tele Intern Bilaspur Dec 26 | Bilaspur | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/tele-intern-bilaspur-dec-26-bajaj-capital-bilaspur-775136) |
 | **Arete IR** | Intern-Project Coordinator, Technical Operations | Hyderabad | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-project-coordinator-technical-operations-arete-ir-hyderabad-781019) |
 | **Deloitte India** | Intern \| Partner and ED Matters \| Mumbai \| Partner and ED Matters | Mumbai | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-partner-and-ed-matters-mumbai-partner-and-ed-matters-deloitte-india-mumbai-780783) |
-| **Marsh McLennan** | Intern - Insurance Operations | Noida | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-insurance-operations-marsh-mclennan-noida-779721) |
-| **Bajaj Capital** | Tele Intern Ambikapur Dec 26 | Ambikapur | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/tele-intern-ambikapur-dec-26-bajaj-capital-ambikapur-777849) |
-| **Bajaj Capital** | Tele Intern Bilaspur Dec 26 | Bilaspur | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/tele-intern-bilaspur-dec-26-bajaj-capital-bilaspur-775136) |
 | **Marsh McLennan** | Intern - Health Consulting Delivery | Noida | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-health-consulting-delivery-marsh-mclennan-noida-779720) |
 | **Marsh McLennan** | Intern – Career Consulting Delivery | Noida | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/intern-career-consulting-delivery-marsh-mclennan-noida-779719) |
 | **PricewaterhouseCoopers Services** | IN_INTERN | Bengaluru | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/in-intern-pricewaterhousecoopers-services-bengaluru-777575) |
 | **Bajaj Capital** | Client Engagement Intern | Indore | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/client-engagement-intern-bajaj-capital-indore-774721) |
+| **Bajaj Capital** | Client Engajement Intern - Dhanbad 2 Dec 26 | Dhanbad | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/client-engajement-intern-dhanbad-2-dec-26-bajaj-capital-dhanbad-774720) |
 | **Fitsol** | ESG Intern | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/esg-intern-fitsol-gurugram-769608) |
 | **Whatfix** | Finance Intern (6 months Internship) | Bengaluru | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/finance-intern-6-months-internship-whatfix-bengaluru-749069) |
 | **Cushman & Wakefield Property Management Services** | EIC Intern | Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/eic-intern-cushman-and-wakefield-property-management-services-gurugram-758341) |
@@ -301,6 +302,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Cactus Communications** | Intern, Product Design | Remote | Remote | Nov 11 | [Apply →](https://tivrin.com/jobs/intern-product-design-cactus-communications-india-609232) |
 | **Olyv** | UI/UX Design Intern | Bengaluru | ₹35k–₹40k a month | Nov 5 | [Apply →](https://tivrin.com/jobs/ui-ux-design-intern-jobs-at-olyv-bengaluru-425973) |
 | **OCM** | Intern, Corporate Accounting | Hyderabad | Direct portal | Nov 13 | [Apply →](https://tivrin.com/jobs/intern-corporate-accounting-ocm-hyderabad-625351) |
+| **Network of Creative Thinkers** | Operations & Project Management Intern | Panchgani | Direct portal | Nov 13 | [Apply →](https://tivrin.com/jobs/operations-and-project-management-intern-network-of-creative-thinkers-panchgani-660519) |
 | **MIKO** | Industrial Design Intern | Mumbai | ₹10k–₹12k a month | Nov 3 | [Apply →](https://tivrin.com/jobs/industrial-design-intern-miko-mumbai-399267) |
 | **P&G Home Products** | CA Internship | Mumbai | Direct portal | Nov 11 | [Apply →](https://tivrin.com/jobs/ca-internship-pandg-home-products-mumbai-607921) |
 | **Mars Int'l** | CA Industrial Internship | Hyderabad | Direct portal | Nov 10 | [Apply →](https://tivrin.com/jobs/ca-industrial-internship-mars-int-l-hyderabad-769116) |
@@ -308,8 +310,6 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **SarvM.AI** | Product Manager Intern Full Time (Remote) | Remote | Remote · ₹10k–₹20k a month | Oct 29 | [Apply →](https://tivrin.com/jobs/product-manager-intern-full-time-remote-sarvm-ai-bengaluru-452031) |
 | **SarvM.AI** | UI UX Intern (Remote) Full Time | Remote | Remote · ₹10k–₹20k a month | Oct 29 | [Apply →](https://tivrin.com/jobs/ui-ux-intern-remote-full-time-sarvm-ai-bengaluru-452032) |
 | **Truww** | Design Intern | Pune | ₹10k a month | Oct 29 | [Apply →](https://tivrin.com/jobs/design-intern-truww-pune-550421) |
-| **Viga Entertainment Technology** | Internship - UI/UX Designer | Bengaluru | ₹10k a month | Oct 26 | [Apply →](https://tivrin.com/jobs/internship-ui-ux-designer-viga-entertainment-technology-bengaluru-255919) |
-| **Rubrik** | Product Management Intern | Bengaluru | Hybrid | Nov 4 | [Apply →](https://tivrin.com/jobs/product-management-intern-rubrik-bengaluru-412190) |
 
 <p align="right"><a href="#global-tech-ai--finance-internships-2026">↑ Back to top</a></p>
 
@@ -337,8 +337,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Teradata** | CAO Innovation and Automation Intern | Pune | Direct portal | Dec 7 | [Apply →](https://tivrin.com/jobs/cao-innovation-and-automation-intern-teradata-pune-776047) |
 | **Atlys** | Growth Intern | Remote | Remote | Dec 2 | [Apply →](https://tivrin.com/jobs/growth-intern-atlys-india-748296) |
 | **Marriott** | Courtyard By Marriott Agra - University Intern - AP - Admin | Agra | Direct portal | Dec 6 | [Apply →](https://tivrin.com/jobs/courtyard-by-marriott-agra-university-intern-ap-admin-marriott-agra-783401) |
-| **Marriott International** | Courtyard By Marriott Agra - University Intern - AP - Operations | Agra | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/courtyard-by-marriott-agra-university-intern-ap-operations-marriott-international-agra-773090) |
 | **Aramya** | Apparel Production Intern | Jaipur | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/apparel-production-intern-aramya-jaipur-769807) |
+| **Marriott International** | Courtyard By Marriott Agra - University Intern - AP - Operations | Agra | Direct portal | Dec 5 | [Apply →](https://tivrin.com/jobs/courtyard-by-marriott-agra-university-intern-ap-operations-marriott-international-agra-773090) |
 | **Paytm Payments Services** | Growth Intern - Noida/Gurgaon | Noida, Gurugram | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/growth-intern-noida-gurgaon-paytm-payments-services-noida-768963) |
 | **Comcast India Engineering Center I** | Intern | Chennai | Direct portal | Dec 3 | [Apply →](https://tivrin.com/jobs/intern-comcast-india-engineering-center-i-chennai-747871) |
 | **Boeing** | Electrical Wire Design & Install Engineering Intern | Bengaluru | Direct portal | Dec 2 | [Apply →](https://tivrin.com/jobs/electrical-wire-design-and-install-engineering-intern-boeing-bengaluru-759819) |
