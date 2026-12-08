@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tivrin.com">
+<a href="https://tivrin.com/go/github">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-white-2400.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-2400.png" />
@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **232 live, verified Global & Remote Software, AI/ML, Data, Product, and Finance internships** across **166 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated board of **232 live, verified Global & Remote Software, AI/ML, Data, Product, and Finance internships** across **166 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -60,10 +60,11 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 ## Candidate & Developer Toolkit
 
 - [**1-Click Autofill Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Fill Workday, Greenhouse, Lever, Ashby, and employer career portals in one click.
+- [**National Campus Leaderboard**](https://tivrin.com/colleges/leaderboard) — Explore verified university placement portals, off-campus internship drives, and top campus-hiring employers.
 - [**ATS Resume Score & Tailor**](https://tivrin.com/tools/resume-score) — Match your resume against any job description and surface key skills.
 - [**Salary & Compensation Calculator**](https://tivrin.com/tools/salary-calculator) — Compare stated compensation and take-home pay across roles.
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify job links and recruiter outreach against official company career portals.
-- [**Query Live Jobs in Claude, ChatGPT or Cursor (MCP)**](https://github.com/tivrin/tivrin-mcp-server) — Connect `https://tivrin.com/mcp/public` with zero sign-in.
+- [**Query Live Jobs in Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server)) with zero sign-in.
 
 ---
 
